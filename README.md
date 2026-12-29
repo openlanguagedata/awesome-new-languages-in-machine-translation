@@ -158,6 +158,14 @@ Aragonese, Aranese, Asturian, Valencian
 Namely: Afar, Afaan Oromo, Awngi, Amharic, Basketo, Dawuro, Dashenech, Geez, Gamo, Gofa, Gurage, Hadiya, Kafa, Korate, Majang, Male, Murule, Nuer, Shakicho, Sidama, Somali, Tigrinya, Wolaytta.
 - Paper: https://aclanthology.org/2024.rail-1.12/
 
+## Indic languages (AI4Bharat / Bodhan AI)
+All 22 scheduled Indian languages (Assamese, Bengali, Bodo, Dogri, Gujarati, Hindi, Kannada, Kashmiri, Konkani, Maithili, Malayalam, Manipuri, Marathi, Nepali, Odia, Punjabi, Sanskrit, Santali, Sindhi, Tamil, Telugu, Urdu) and English.
+
+- Model (Indic-Translate): https://huggingface.co/bodhan-ai/indic-translate
+- Models and datasets (IndicTrans2): https://huggingface.co/collections/ai4bharat/indictrans2
+- Code (IndicTrans2): https://github.com/AI4Bharat/IndicTrans2
+- Paper (IndicTrans2): https://arxiv.org/abs/2305.16307
+- Interface (IndicTrans2): https://models.ai4bharat.org/#/nmt/v2
 
 ## Hundreds of diverse languages (Apertium)
 Apertium is a system of rule-based machine translation. 
